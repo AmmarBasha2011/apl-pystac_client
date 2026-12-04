@@ -1,0 +1,20 @@
+{
+  "name": "pystac_client",
+  "package": "pystac-client",
+  "version": "1.0.0",
+  "title": "مكتبة pystac_client — مكتبة pystac_client للغة APL للغة APL",
+  "description": "مكتبة pystac_client للغة APL. كلمات عربية للغة APL تلف حزمة pystac_client.",
+  "entry": "pystac_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pystac-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pystac_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pystac_client"
+}
